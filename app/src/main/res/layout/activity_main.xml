@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundScreen"
+    tools:context=".MainActivity">
+
+    <View
+        android:id="@+id/viewStatusBar"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/statusBarColor"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/layoutHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/surfaceCard"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/viewStatusBar">
+
+        <ImageButton
+            android:id="@+id/btnCloseApp"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/shape_close_button"
+            android:contentDescription="@string/cd_close_app"
+            android:padding="10dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_close" />
+
+        <ImageView
+            android:id="@+id/ivHeaderLogo"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:contentDescription="@string/cd_pizza_logo"
+            android:src="@drawable/ic_pizza_logo" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvHeaderTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textColor="@color/textPrimary"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvHeaderSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/header_subtitle"
+                android:textColor="@color/textSecondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnAuthorInfo"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/shape_info_button"
+            android:contentDescription="@string/cd_author_info"
+            android:padding="10dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_info" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scrollContent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="20dp"
+        app:layout_constraintBottom_toTopOf="@id/layoutBottomBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutHeader">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/PizzaSectionTitleStyle"
+                android:text="@string/section_size" />
+
+            <LinearLayout
+                android:id="@+id/layoutSizeSmall"
+                style="@style/PizzaOptionRowStyle">
+
+                <TextView
+                    android:id="@+id/tvSizeBadgeSmall"
+                    style="@style/PizzaBadgeTextStyle"
+                    android:text="@string/size_badge_small" />
+
+                <TextView
+                    android:id="@+id/tvSizeLabelSmall"
+                    style="@style/PizzaOptionLabelStyle"
+                    android:text="@string/size_small" />
+
+                <TextView
+                    android:id="@+id/tvSizePriceSmall"
+                    style="@style/PizzaOptionPriceStyle"
+                    android:text="@string/price_small" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutSizeMedium"
+                style="@style/PizzaOptionRowStyle">
+
+                <TextView
+                    android:id="@+id/tvSizeBadgeMedium"
+                    style="@style/PizzaBadgeTextStyle"
+                    android:text="@string/size_badge_medium" />
+
+                <TextView
+                    android:id="@+id/tvSizeLabelMedium"
+                    style="@style/PizzaOptionLabelStyle"
+                    android:text="@string/size_medium" />
+
+                <TextView
+                    android:id="@+id/tvSizePriceMedium"
+                    style="@style/PizzaOptionPriceStyle"
+                    android:text="@string/price_medium" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutSizeLarge"
+                style="@style/PizzaOptionRowStyle">
+
+                <TextView
+                    android:id="@+id/tvSizeBadgeLarge"
+                    style="@style/PizzaBadgeTextStyle"
+                    android:text="@string/size_badge_large" />
+
+                <TextView
+                    android:id="@+id/tvSizeLabelLarge"
+                    style="@style/PizzaOptionLabelStyle"
+                    android:text="@string/size_large" />
+
+                <TextView
+                    android:id="@+id/tvSizePriceLarge"
+                    style="@style/PizzaOptionPriceStyle"
+                    android:text="@string/price_large" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/PizzaSectionTitleStyle"
+                android:layout_marginTop="20dp"
+                android:text="@string/section_crust" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/layoutCrustTraditional"
+                    style="@style/PizzaCrustCardStyle"
+                    android:layout_marginEnd="8dp">
+
+                    <TextView
+                        android:id="@+id/tvCrustTraditional"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/crust_traditional"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvCrustTraditionalPrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/crust_free" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutCrustThin"
+                    style="@style/PizzaCrustCardStyle"
+                    android:layout_marginEnd="8dp">
+
+                    <TextView
+                        android:id="@+id/tvCrustThin"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/crust_thin"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvCrustThinPrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/crust_free" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutCrustCheese"
+                    style="@style/PizzaCrustCardStyle">
+
+                    <TextView
+                        android:id="@+id/tvCrustCheese"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/crust_cheese"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvCrustCheesePrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/crust_cheese_price" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                style="@style/PizzaSectionTitleStyle"
+                android:layout_marginTop="20dp"
+                android:text="@string/section_toppings" />
+
+            <TextView
+                style="@style/PizzaSectionHintStyle"
+                android:text="@string/section_toppings_hint" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/layoutToppingPepperoni"
+                    style="@style/PizzaToppingCardStyle"
+                    android:layout_marginEnd="8dp">
+
+                    <ImageView
+                        android:id="@+id/ivToppingPepperoni"
+                        style="@style/PizzaToppingIconStyle"
+                        android:contentDescription="@string/topping_pepperoni"
+                        android:src="@drawable/ic_topping_pepperoni" />
+
+                    <TextView
+                        android:id="@+id/tvToppingPepperoni"
+                        style="@style/PizzaToppingTitleStyle"
+                        android:text="@string/topping_pepperoni" />
+
+                    <TextView
+                        android:id="@+id/tvToppingPepperoniPrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/topping_price_pepperoni" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutToppingCheese"
+                    style="@style/PizzaToppingCardStyle"
+                    android:layout_marginEnd="8dp">
+
+                    <ImageView
+                        android:id="@+id/ivToppingCheese"
+                        style="@style/PizzaToppingIconStyle"
+                        android:contentDescription="@string/topping_cheese"
+                        android:src="@drawable/ic_topping_cheese" />
+
+                    <TextView
+                        android:id="@+id/tvToppingCheese"
+                        style="@style/PizzaToppingTitleStyle"
+                        android:text="@string/topping_cheese" />
+
+                    <TextView
+                        android:id="@+id/tvToppingCheesePrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/topping_price_cheese" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutToppingMushrooms"
+                    style="@style/PizzaToppingCardStyle">
+
+                    <ImageView
+                        android:id="@+id/ivToppingMushrooms"
+                        style="@style/PizzaToppingIconStyle"
+                        android:contentDescription="@string/topping_mushrooms"
+                        android:src="@drawable/ic_topping_mushrooms" />
+
+                    <TextView
+                        android:id="@+id/tvToppingMushrooms"
+                        style="@style/PizzaToppingTitleStyle"
+                        android:text="@string/topping_mushrooms" />
+
+                    <TextView
+                        android:id="@+id/tvToppingMushroomsPrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/topping_price_mushrooms" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/layoutToppingOlives"
+                    style="@style/PizzaToppingCardStyle"
+                    android:layout_marginEnd="8dp">
+
+                    <ImageView
+                        android:id="@+id/ivToppingOlives"
+                        style="@style/PizzaToppingIconStyle"
+                        android:contentDescription="@string/topping_olives"
+                        android:src="@drawable/ic_topping_olives" />
+
+                    <TextView
+                        android:id="@+id/tvToppingOlives"
+                        style="@style/PizzaToppingTitleStyle"
+                        android:text="@string/topping_olives" />
+
+                    <TextView
+                        android:id="@+id/tvToppingOlivesPrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/topping_price_olives" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutToppingBacon"
+                    style="@style/PizzaToppingCardStyle"
+                    android:layout_marginEnd="8dp">
+
+                    <ImageView
+                        android:id="@+id/ivToppingBacon"
+                        style="@style/PizzaToppingIconStyle"
+                        android:contentDescription="@string/topping_bacon"
+                        android:src="@drawable/ic_topping_bacon" />
+
+                    <TextView
+                        android:id="@+id/tvToppingBacon"
+                        style="@style/PizzaToppingTitleStyle"
+                        android:text="@string/topping_bacon" />
+
+                    <TextView
+                        android:id="@+id/tvToppingBaconPrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/topping_price_bacon" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutToppingJalapeno"
+                    style="@style/PizzaToppingCardStyle">
+
+                    <ImageView
+                        android:id="@+id/ivToppingJalapeno"
+                        style="@style/PizzaToppingIconStyle"
+                        android:contentDescription="@string/topping_jalapeno"
+                        android:src="@drawable/ic_topping_jalapeno" />
+
+                    <TextView
+                        android:id="@+id/tvToppingJalapeno"
+                        style="@style/PizzaToppingTitleStyle"
+                        android:text="@string/topping_jalapeno" />
+
+                    <TextView
+                        android:id="@+id/tvToppingJalapenoPrice"
+                        style="@style/PizzaToppingPriceStyle"
+                        android:text="@string/topping_price_jalapeno" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/layoutBottomBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/surfaceCard"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/tvOrderSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/textSecondary"
+            android:textSize="13sp"
+            tools:text="Средняя (30 см) · Традиционное · Без добавок" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/total_label"
+                android:textColor="@color/textPrimary"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTotalPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/pizzaPrimary"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                tools:text="540 ₽" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnOrder"
+            style="@style/PizzaPrimaryButtonStyle"
+            android:text="@string/btn_order" />
+
+        <LinearLayout
+            android:id="@+id/layoutOrderResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_result_panel"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="10dp"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="@string/cd_order_success"
+                android:src="@drawable/ic_check_circle" />
+
+            <TextView
+                android:id="@+id/tvOrderResultMessage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
+                android:layout_weight="1"
+                android:textColor="@color/successGreen"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="Заказ принят! К оплате: 540 ₽" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnNewOrder"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/shape_button_secondary"
+                android:paddingHorizontal="12dp"
+                android:text="@string/btn_new_order"
+                android:textAllCaps="false"
+                android:textColor="@color/successGreen"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Конструктор пиццы</string>
+    <string name="header_subtitle">Соберите свою идеальную пиццу</string>
+    <string name="cd_close_app">Закрыть приложение</string>
+    <string name="cd_author_info">Информация об авторе</string>
+    <string name="cd_pizza_logo">Логотип пиццерии</string>
+    <string name="cd_student_avatar">Аватар студента</string>
+    <string name="cd_order_success">Заказ подтверждён</string>
+
+    <string name="section_size">Размер пиццы</string>
+    <string name="size_badge_small">25</string>
+    <string name="size_badge_medium">30</string>
+    <string name="size_badge_large">35</string>
+    <string name="size_small">Маленькая (25 см)</string>
+    <string name="size_medium">Средняя (30 см)</string>
+    <string name="size_large">Большая (35 см)</string>
+    <string name="price_small">390 ₽</string>
+    <string name="price_medium">540 ₽</string>
+    <string name="price_large">690 ₽</string>
+
+    <string name="section_crust">Толщина теста</string>
+    <string name="crust_traditional">Традиционное</string>
+    <string name="crust_thin">Тонкое</string>
+    <string name="crust_cheese">Сырный борт</string>
+    <string name="crust_free">+0 ₽</string>
+    <string name="crust_cheese_price">+110 ₽</string>
+
+    <string name="section_toppings">Топпинги</string>
+    <string name="section_toppings_hint">Нажмите на иконку, чтобы добавить ингредиент</string>
+    <string name="topping_pepperoni">Пепперони</string>
+    <string name="topping_cheese">Моцарелла</string>
+    <string name="topping_mushrooms">Шампиньоны</string>
+    <string name="topping_olives">Оливки</string>
+    <string name="topping_bacon">Бекон</string>
+    <string name="topping_jalapeno">Халапеньо</string>
+
+    <string name="topping_price_pepperoni">+90 ₽</string>
+    <string name="topping_price_cheese">+80 ₽</string>
+    <string name="topping_price_mushrooms">+70 ₽</string>
+    <string name="topping_price_olives">+60 ₽</string>
+    <string name="topping_price_bacon">+95 ₽</string>
+    <string name="topping_price_jalapeno">+65 ₽</string>
+
+    <string name="summary_no_toppings">Без добавок</string>
+    <string name="order_summary_format">%1$s · %2$s · %3$s</string>
+    <string name="total_label">Итого:</string>
+    <string name="price_format">%1$d ₽</string>
+    <string name="btn_order">Оформить заказ</string>
+    <string name="btn_new_order">Сбросить</string>
+    <string name="order_confirmed_format">Заказ принят! К оплате: %1$d ₽</string>
+
+    <string name="author_screen_title">Об авторе</string>
+    <string name="author_description">Индивидуальный проект на тему «Конструктор заказа пиццы» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Васильев Л.С. группы 402-ИС-23. Руководитель проекта Кусков Ф. В..</string>
+    <string name="btn_back">Назад</string>
+</resources>

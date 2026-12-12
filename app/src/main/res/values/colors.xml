@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1A1C1E</color>
+    <color name="backgroundScreen">#F8F9FA</color>
+    <color name="surfaceCard">#FFFFFF</color>
+    <color name="pizzaPrimary">#E85D26</color>
+    <color name="pizzaPrimaryDark">#C84614</color>
+    <color name="pizzaPrimarySoft">#FFF3ED</color>
+    <color name="strokeNeutral">#E2E8F0</color>
+    <color name="textPrimary">#1E293B</color>
+    <color name="textSecondary">#64748B</color>
+    <color name="badgeNeutralBg">#F1F5F9</color>
+    <color name="successGreen">#16A34A</color>
+    <color name="successGreenSoft">#DCFCE7</color>
+    <color name="statusBarColor">#000000</color>
+</resources>

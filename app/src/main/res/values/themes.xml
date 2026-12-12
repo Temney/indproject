@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PizzaConstructor" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/pizzaPrimary</item>
+        <item name="colorPrimaryDark">@color/statusBarColor</item>
+        <item name="colorAccent">@color/pizzaPrimary</item>
+        <item name="android:statusBarColor">@color/statusBarColor</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/backgroundScreen</item>
+    </style>
+</resources>
